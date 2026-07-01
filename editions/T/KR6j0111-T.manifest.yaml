@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6j0111/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0111/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大乘觀想曼拏羅淨諸惡趣經
+  identifiers:
+    krp: KR6j0111
+    cbeta: T19n0939
+    cbeta_old_id: T19n0939
+    authorityid: CA0001232
+    json_key: T0939
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0939.xml
+    old_id: T19n0939
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0111_000-T.yaml, hash: 'sha256:9476cb0d6ae8c65cedbc865fcda4346c3751d0b8070f2123ed872d56b70d3c6a'}
+  - {seq: 1, filename: KR6j0111_001-T.yaml, hash: 'sha256:029d4aae75576e6ac8345462f3fae322a859fac2a75875c655375a68d436a9a8'}
+  - {seq: 2, filename: KR6j0111_002-T.yaml, hash: 'sha256:1e7b62c0fab7fb7c272fb2f79162151026818376920716fb848e83745479938f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0111_000-T.markers.yaml, hash: 'sha256:3a754a9f9dc3f167b30b0d3cd6dea88ca45b88695f74dde78cdeff117612a4ae'}
+  - {seq: 1, role: markers, filename: assets/KR6j0111_001-T.markers.yaml, hash: 'sha256:5a04e0fc209a9fae3678e70041db4c5125d71dbf7809de503579982af01eb306'}
+  - {seq: 2, role: markers, filename: assets/KR6j0111_002-T.markers.yaml, hash: 'sha256:c180327cd020163df2b1c17baf7b7194bb8d660e8d9d91d3c2b68649277276d8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0111_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4127
+  label: '佛說大乘觀想曼拏羅淨諸惡
+
+    趣經卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0111_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 5317
+  label: '佛說大乘觀想曼拏羅淨諸惡趣
+
+    經卷下'
+  type: juan
+  level: 1
+hash: sha256:04c4785057e544bac7d8eb4edeb54f9ff486bf3457cc45b0e2a8650d896c28ea
